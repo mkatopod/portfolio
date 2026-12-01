@@ -1,3 +1,7 @@
+h1, h2, h3, p, body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -5,7 +9,6 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
     line-height: 1.6;
     color: #333;
 }
@@ -152,11 +155,127 @@ footer {
     margin: 10px 0;
 }
 
-#figma1, #figma2, #figma3, #figma4, #figma5 {
-    max-width: 50%;
+
+#figma1, #figma2, #figma3 {
+    width: 30%;
     height: auto;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    margin: 0 auto;
+    background: white;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+#figma4 {
+    width: 200px;
+    height: 400px;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    margin: 0 auto;
+    background: white;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+#figma5 {
+    width: 500px;
+    height: 300px;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    margin: 0 auto;
+    background: white;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+#revised1, #revised2, #revised3, #revised4 {
+    width: 60%;
+    height: auto;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    margin: 0 auto;
+    background: white;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.revised-images-1, #figma-images-2, #figma-images-3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#homepageimg {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    margin: 0 auto;
+    background: white;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+#final-text {
+    font-size: 1rem;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+#final-link {
     display: block;
-    margin: 20px auto;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #b36195;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#final-link:hover {
+    text-decoration: underline;
+}
+
+#revised-caption-1, #revised-caption-2, #revised-caption-3, #revised-caption-4, #figma-caption-1, #figma-caption-2, #figma-caption-3, #figma-caption-4, #figma-caption-5  {
+    font-size: 0.8rem;
+    text-align: center;
+    margin-bottom: 20px;
 }
 
 .carousel {
@@ -168,6 +287,7 @@ footer {
     overflow: hidden;
     box-shadow: 0 4px 12px rgba(0,0,0,0.2);
 }
+
 
 .slide-content img {
     width: 75%;
