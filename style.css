@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    background: #111;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #b36195;
+}
+
+.hero {
+    height: 50vh;
+    background: linear-gradient(135deg, #b36195, #9d3567);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    margin: 15px 0;
+    font-size: 1.2rem;
+}
+
+button {
+    padding: 12px 24px;
+    border: none;
+    background: white;
+    color: #9d3567;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: transform 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.section {
+    padding: 80px 20px;
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+}
+
+
+.project-card {
+    max-width: 500px;
+    margin: 30px auto 0;
+    background: #f4f4f4;
+    padding: 10px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+footer {
+    text-align: center;
+    background: #111;
+    color: white;
+    padding: 20px;
+}
+
+#projects-h2 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+#projects-p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+#storyjumper {
+    padding: 80px 20px;
+    max-width: 1100px;
+    margin: auto;
+    text-align: left;
+}
+
+#storyjumper-list, #storyjumper-tasks, #storyjumper-problems, #storyjumper-steps {
+    list-style: disc;
+    padding: 10px;
+    list-style-position: inside;
+}
+
+
+#storyjumper-h2 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+#spacing {
+    margin: 10px 0;
+}
+
+#figma1, #figma2, #figma3, #figma4, #figma5 {
+    max-width: 50%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+.carousel {
+    width: 600px;
+    margin: 10px auto;
+    position: relative;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.slide-content img {
+    width: 75%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+.caption {
+    padding: 15px;
+    text-align: center;
+}
+
+.caption h3 {
+    margin-bottom: 8px;
+}
+
+.caption p {
+    color: #555;
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.arrow:hover {
+    background-color: #b36195;
+}
+
+.left {
+    left: 10px;
+}
+
+.right {
+    right: 10px;
+}

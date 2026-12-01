@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StoryJumper | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">NAME HERE</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="storyjumper" class="section">
+        <h2 id="storyjumper-h2">StoryJumper</h2>
+        <ul id="storyjumper-list">
+            <li>Worked in Group or Independently: Group</li>
+            <li>Duration: About 14 weeks</li>
+            <li>Tools Implemented: Figma, Material Design 3, Visual Studio Code, HTML, CSS, and JavaScript</li>
+        </ul>
+        <p>
+        <p>StoryJumper is a website where you can create your own book. From there on, you can publish your book, read other books, view authors, and much more. The problem is that the existing website has been online for over 10 years and has not had any updates or improvements, and it needs new usability standards. As a team, we reviewed the website and identified areas for improvement. These include...</p>
+        <ul id="storyjumper-problems">
+            <li>Lots of scrolling in some sections</li>
+            <li>Header is clutter with a lot of buttons/links</li>
+            <li>Search bar does not work well</li>
+            <li>Many visual inconsistencies</li>
+        </ul>
+        <p>To fix the problem, we wanted to tackle these issues and give the website a fresh new look by starting from a low-fidelity wireframe of sketches and gradually refining it into a high-fidelity prototype.</p>
+        <hr id="spacing">
+        <p>To start off, we had to create our first wireframes which are shown below. These were rough sketches of what we envisioned for the redesigned website.</p>
+        
+        <div class="carousel">
+            <button class="arrow left" id="prevBtn"> ❮ </button>
+            <div class="slide-content">
+                <img id="carousel-image" src="" alt="Carousel Image">
+                <div class="caption">
+                    <h3 id="carousel-title"></h3>
+                    <p id="carousel-text"></p>
+                </div>
+            </div>
+            <button class="arrow right" id="nextBtn"> ❯ </button>
+        </div>
+
+        <p>While working on our wireframes, we also set up some tasks for our user studies to gather feedback and validate our design decisions. We chose to do three tasks, which were...</p>
+        <ul id="storyjumper-tasks">
+            <li>Find the book “Tied Together”</li>
+            <li>Find where you can create a story book</li>
+            <li>Locate the author gallery</li>
+        </ul>
+        <p>Once we finished our sketches, we then went through and did five user study cases. Each case involved participants completing the tasks we had outlined, and we observed their interactions with the prototype to gather valuable feedback.</p>
+        <p>Based on the feedback from our user studies, our users did not have much trouble using our wireframes and gave us feedback on some potential design changes. These major changes were implementing only one search bar on the library page, creating a blue search bar button on the header, and implementing a way where the search feature can look up other things like author names. </p>
+
+        <p>With these changes in mind, we proceeded onto the next step by creating more wireframes but implemented them into Figma. Using Figma, we created both a desktop and mobile version of the redesigned website. Below are a few of the wireframes we created.</p>
+        <img id="figma1" src="images/figma1.png" alt="Figma Wireframe">
+        <img id="figma2" src="images/figma2.png" alt="Figma Wireframe 2">
+        <img id="figma3" src="images/figma3.png" alt="Figma Wireframe 3">
+        <p>Once we got our Figma wireframes completed, we next did another set of user studies to see how our users interacted with the redesigned website and gathered further feedback for improvements.</p>
+        <p>Based on the feedback from our second set, one thing we noticed is that our users became confused when they could not find the search feature immediately. As a fix from our previous user study, we decided to put our search bar in the library section but since our users had issues finding it in this user study, we decided that this a potential fix. Another thing for improvement is clearly labeling buttons as our users found it confusing when completing a task. An example of this is when finding the authors page, the user seemed confused on where to find the author button. Overall, we noticed from our user studies that we needed to make our interface more intuitive and visually clear.</p>
+
+        <p>In response to the feedback, we made several adjustments to our Figma design and added some additional pages for better navigation and user guidance. Below are two examples of the homepage in it's dark mode.</p>
+        <img id="figma4" src="images/figma4.png" alt="Figma Wireframe 4">
+        <img id="figma5" src="images/figma5.png" alt="Figma Wireframe 5">
+        <p>Before our last user study, we decided to change one of our tasks to better align with the feedback we had received from our previous studies. We removed the create a book task in replace of finding dark/light mode, as our focus was to see if the user could find this feature easily.</p>
+        <p>During this last user study, we observed that our users were able to easily use the website but there were still things we noticed that can be improved. One is instead of an account page to replace it with a settings page and move the dark/light mode inside it. Another potential issue was users trying to return to the home page, so instead of us originally going with the logo, we could implement a home button as some of our users found it difficult to navigate back to the home page. We also found that one of our users did not like two separate pages for teachers and authors.</p>
+        <p>Overall, the last user study provided valuable insights into how our users interact with the redesigned website and highlighted areas for further improvement.</p>
+        <hr id="spacing">
+        <p>Once we had covered all our user studies and looked over our Figma, it was time to implement the final design into an actual website. This involved translating the wireframes and design elements from Figma into functional HTML, CSS, and JavaScript code. For a few weeks, we took steps into building the website each week. This process included the following...</p>
+        <ul id="storyjumper-steps">
+            <li>Implementing loading states and animations</li>
+            <li>Adding a search bar and filter section</li>
+            <li>Creating a form in the account page with feedback</li>
+            <li>Adding accessibility and dark mode</li>
+            <li>Fixing bugs and improving performance</li>
+            <li>Deploying the website and ensuring it is live</li>
+        </ul>
+        <p>As we neared the end of our development, we actually had to go through a big change in our website before deploying it. This mainly involved making the website look more modern by updating the color scheme and layout. Below are a few screenshots of how it looks after the changes.</p>
+        <!--Implement carousel here!!!-->
+
+        <!--Then, finish up with this: Present the final product End with the finished result. Include screenshots or a link to the live site. Make it clear what the user experience looks like now compared to where it started-->
+
+        <hr id="spacing">
+
+    </section>
+
+
+    <footer>
+        <p>&copy; 2026 NAME HERE. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
